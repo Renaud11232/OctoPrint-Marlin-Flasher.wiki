@@ -42,3 +42,11 @@ If the library you want to install is not available through this, you can always
 ## Flash
 
 ![Flash](https://raw.githubusercontent.com/Renaud11232/OctoPrint-Marlin-Flasher/master/extras/wiki/img/flash.png)
+
+Once your cores and libraries are sucessfully installed, all you need to do is to select the appropriate board and board options and click `Flash`.
+
+![Flash Board](https://raw.githubusercontent.com/Renaud11232/OctoPrint-Marlin-Flasher/master/extras/wiki/img/flash_board.png)
+
+If everything goes well you should get a green message saying the board was successfully flashed.
+
+If for some reason the compilation or flashing process fails, you will see a pop up showing the error messages.
