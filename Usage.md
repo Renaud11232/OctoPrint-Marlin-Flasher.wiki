@@ -27,11 +27,17 @@ If there is no core supporting your mainboard available you still have two optio
 
 * If your third party board definition comes with a custom package index `.json` file (ie: [Sanguino](https://github.com/Lauszus/Sanguino)), you can configure `arduino-cli` to use it following [this](https://github.com/arduino/arduino-cli#adding-3rd-party-cores).
 
-* If not, you can download the corresponding 3rd party hardware files manually and place them in `~/Arduino/hardware` or `C:\Users\UserName\Documents\Arduino\hardware` (ie: [anet-board](https://github.com/SkyNet3D/anet-board))
+* If not, you can download the corresponding 3rd party hardware files manually and place them in `~/Arduino/hardware` on Linux or `C:\Users\UserName\Documents\Arduino\hardware` on Windows (ie: [anet-board](https://github.com/SkyNet3D/anet-board))
 
 ## Libraries
 
 ![Libraries](https://raw.githubusercontent.com/Renaud11232/OctoPrint-Marlin-Flasher/master/extras/wiki/img/libraries.png)
+
+This section allows you to install additional libraries that might be needed in order to compile the uploaded sketch. To use it simply search for the library name and click the install button.
+
+![Libraries search](https://raw.githubusercontent.com/Renaud11232/OctoPrint-Marlin-Flasher/master/extras/wiki/img/libraries_search.png)
+
+If the library you want to install is not available through this, you can always manually install it by placing it into `~/Arduino/libraries` or `C:\Users\UserName\Documents\Arduino\libraries` on Windows.
 
 ## Flash
 
