@@ -10,3 +10,5 @@ You can now click `Finish`.
 These settings can also be edited later. To do that simply click on the little wrench at the top of the page to access Octoprint's settings, look for the `Marlin Flasher` settings and here you can edit them again.
 
 ![Settings](https://raw.githubusercontent.com/Renaud11232/OctoPrint-Marlin-Flasher/master/extras/wiki/img/settings.png)
+
+You may also want to add custom boards. This is now possible directly through the configuration pages. Just add the URL to you custom boards definition, click save, and search for your new core/s.
