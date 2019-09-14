@@ -6,7 +6,7 @@ Don't blame me or be too harsh, I'm developping this on my free time alone and, 
 
 ## Warning
 
-As `arduino-cli` is still under developpement, this plugin only supports one version at a time. Before posting an issue or asking for help, be sure to use `arduino-cli` version `0.4.0`.
+As `arduino-cli` is still under developpement, this plugin only supports one version at a time. Before posting an issue or asking for help, be sure to use `arduino-cli` version `0.5.0`.
 
 ## Guides
 
