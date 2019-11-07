@@ -11,3 +11,4 @@
 * [Usage](Usage)
   * [Arduino Flashing](Arduino-Flashing)
   * [PlatformIO Flashing](PlatformIO-Flashing)
+* [Issues](Issues)
