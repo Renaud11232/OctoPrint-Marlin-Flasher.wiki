@@ -1,0 +1,37 @@
+The Settings Menu is where you can easily configure the plugin. It's also that same settings page that will be shown once you have installed the plugin. This menu is divided into three sections. One for the global settings, and one per Flashing method (Arduino or PlatformIO).
+
+## Gloabal Settings
+
+![Global Settings](img/configuration/global.png)
+
+### Platform
+
+This is used to tell which flashing platform you will use to update Marlin. If you usually update Marlin using `Arduino IDE`, then pick Arduino. If you usually update your firmware using `Plaform.io`, then pick Platform.io. Platform.io is the only one to support more powerful 32bit boards.
+
+### Maximum upload
+
+This is the maximum file size that you will be able to upload. 20MB is typically enough for Marlin. This setting needs OctoPrint to be restarted to be taken into account.
+
+## Arduino Settings
+
+![Arduino Settings](img/configuration/arduino.png)
+
+### Path to arduino-cli
+
+This is the full path to the `arduino-cli` executable. So if you did put yours in `/opt`, you will need to enter `/opt/arduino-cli`. On Windows this will look like `C:\path\to\arduino-cli.exe`.
+
+### Sketch .ino
+
+This is the name of the Arduino Sketch file (the one with the `.ino` extension). For Marlin, `Marlin.ino` will work. This is useful if you want to flash something else than Marlin, or if you specific Marlin sketch isn't named `Marlin.ino`.
+
+### Additional Boards URLs
+
+This is useful if your board isn't supported by Arduino out of the box but can be installed via the board manager. For instance, the Anet A8 board can be flashed with arduino but with the [Sanguino package](https://github.com/Lauszus/Sanguino). One per line.
+
+## Platform.io Settings
+
+![Platform.io Settings](img/configuration/platformio.png)
+
+### Path to Platformio-Core
+
+This is the full path to the `platformio` or `pio` executable where pip did install it.
