@@ -6,12 +6,6 @@ If you think the plugin crashed, or did not work as it should have. Check in the
 
 You can also ask for improvements, like adding a feature, improving an existing one, or even just ask questions there.
 
-## Get on Discord
-
-If you still need help, I've opened a Discord server.
-
-[![Discord Banner](https://discordapp.com/api/guilds/569257302184689674/widget.png?style=banner2)](https://discord.gg/evMfXwT)
-
 ## Just remember
 
 I'm a human, I sleep, I eat, and I'm not available 24/7. Don't expect an answer in seconds after posting 😃. (also I'm on GMT+1)
