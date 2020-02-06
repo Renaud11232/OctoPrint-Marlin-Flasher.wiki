@@ -1,4 +1,4 @@
-In order to be able to flash a Platform.io project, you will need to install `PlatformIO-Core`. `PlatformIO-Core` is a lightweight command line tool to work with Platform.io projects. It is the only way to flash Marlin on more modern 32bit boards.
+In order to be able to flash a Platform.io project, you will need to install `PlatformIO-Core`. `PlatformIO-Core` is a lightweight command line tool to work with Platform.io projects. It is the only way to flash Marlin on more modern 32bits boards.
 
 ## Installation
 
@@ -55,6 +55,8 @@ Once it's done you may have to restart the machine.
 
 ## ARMmbed boards (Linux only)
 
+If your board does not appear as a removable drive, you can safely ignore this.
+
 Some boards need to use the `mbed` upload protocol, ie: BigTreeTech SKR 1.3. Which basically means your board appears as a removable drive.
 
 On Windows hosts this will work perfectly fine out of the box as the board will be automatically mounted and assigned a partition letter.
@@ -70,7 +72,4 @@ sudo apt install udevil
 sudo systemctl enable devmon@pi
 sudo systemctl start devmon@pi
 ```
-On a Raspberry Pi running OctoPi, you can use these commands as they are. Otherwise, be sure to type in the
-name of the user that runs OctoPrint instead of `pi`
-
-If your board does not appear as a removable drive, you can safely ignore this.
+On a Raspberry Pi running OctoPi, you can use these commands as they are. Otherwise, be sure to type in the name of the user that runs OctoPrint instead of `pi`
