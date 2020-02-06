@@ -22,7 +22,7 @@ If Windows doesn't find the `pip` command :
 python -m pip install platformio
 ```
 
-Once it is installed, you will need to know where it got installed. To do this you can do :
+Once it is installed, you will need to know where it got installed. To do this you can do (Linux and Windows' cmd) :
 
 ```bash
 where platformio
