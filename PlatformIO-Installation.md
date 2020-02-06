@@ -40,7 +40,7 @@ Just remember where it is installed, you will need that later when configuring t
 
 Do not install this in the same `virtualenv` as OctoPrint. PlatformIO has some dependency conflicts with OctoPrint.
 
-## udev rules and groups
+## udev rules and groups (Linux only)
 
 On Linux, you will need to add some custom udev rules for PlatformIO and permissions for your user.
 
@@ -53,7 +53,7 @@ sudo usermod -a -G plugdev $USER
 
 Once it's done you may have to restart the machine.
 
-## ARMmbed boards
+## ARMmbed boards (Linux only)
 
 Some boards need to use the `mbed` upload protocol, ie: BigTreeTech SKR 1.3. Which basically means your board appears as a removable drive.
 
