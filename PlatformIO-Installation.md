@@ -55,8 +55,6 @@ Once it's done you may have to restart the machine.
 
 ## ARMmbed boards (Linux only)
 
-If your board does not appear as a removable drive, you can safely ignore this.
-
 Some boards need to use the `mbed` upload protocol, ie: BigTreeTech SKR 1.3. Which basically means your board appears as a removable drive.
 
 On Windows hosts this will work perfectly fine out of the box as the board will be automatically mounted and assigned a partition letter.
