@@ -71,3 +71,14 @@ sudo systemctl enable devmon@pi
 sudo systemctl start devmon@pi
 ```
 On a Raspberry Pi running OctoPi, you can use these commands as they are. Otherwise, be sure to type in the name of the user that runs OctoPrint instead of `pi`
+
+### Unit file devmon@pi.service does not exist.
+
+Due to a bug in  the package `udevil@0.4.4-1`, the service file is not created at the right place. To fix this, you can do :
+
+```bash
+sudo cp /usr/lib/arm-linux-gnueabihf/systemd/system/devmon\@.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable devmon@pi
+sudo systemctl start devmon@pi
+```
