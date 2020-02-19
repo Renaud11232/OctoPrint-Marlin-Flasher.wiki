@@ -4,13 +4,17 @@ Once everything is installed and properly configured, you should be ready to use
 
 ![Project Section](img/usage/platformio/project.png)
 
-In this section you can upload a `.zip` file containing the source code of a Platform.io project. This file should contain the `platformio.ini` file correctly configured.
+In this section you can upload a `.zip` file containing the source code of a Platform.io project. This file must contain the `platformio.ini` file. You don't need to modify the `platformio.ini` file anymore as the possible environments should now be detected, and if more than one is possible you will be able to select it within the web UI.
+
+If you changed the directory structure of Marlin or did not upload Marlin, `platformio.ini` still have to be properly configured as the detection will not work.
 
 ## Flash
 
 ![Flash Section](img/usage/platformio/flash.png)
 
-This section starts the compilation and flashing process. Depending on the power of the computer hosting OctoPrint, this may take some time.
+This section starts the compilation and flashing process. You just need to select which PlatformIO environment you need based on your board. The proposed environments a deduced from your `Configuration.h`'s `MOTHERBOARD` value. If none is available or could not be detected, the default PlatformIO environment will be used as configured in `platformio.ini`. If there's only one possible environment for your `MOTHERBOARD`, it will be automatically selected.
+
+Depending on the power of the computer hosting OctoPrint, this may take some time.
 
 If everything goes well you should be granted with a green message saying the flashing process ended successfully. Some board will still need a manual reset before they use the new firmware.
 
