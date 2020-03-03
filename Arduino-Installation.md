@@ -2,7 +2,7 @@ In order to be able to flash an Arduino firmware you will need to install `ardui
 
 ## Download
 
-`arduino-cli` can be download from the official [GitHub page](https://github.com/arduino/arduino-cli/releases). Currently, only version `0.5.0`, `0.6.0`, `0.7.x` and `0.8.x` are supported by the plugin. There are a few links depending of the environment you will be running it on (Windows, Linux, ...). Pick the one that will work for you. If you are using a Rasberry Pi, you should use the `Linux_ARMv6` version. Download it and extract it somewhere on the system that runs OctoPrint. On Linux, I like to place it in the `/opt` directory. Just remember where you did place it.
+`arduino-cli` can be download from the official [GitHub page](https://github.com/arduino/arduino-cli/releases). Currently, only version `0.5.0`, `0.6.0`, `0.7.x`, `0.8.x` and `0.9.x` are supported by the plugin. There are a few links depending of the environment you will be running it on (Windows, Linux, ...). Pick the one that will work for you. If you are using a Rasberry Pi, you should use the `Linux_ARMv6` version. Download it and extract it somewhere on the system that runs OctoPrint. On Linux, I like to place it in the `/opt` directory. Just remember where you did place it.
 
 ## Install script
 
