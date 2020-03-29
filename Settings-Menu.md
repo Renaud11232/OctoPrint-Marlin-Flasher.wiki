@@ -22,7 +22,7 @@ This is the full path to the `arduino-cli` executable. So if you did put yours i
 
 ### Sketch .ino
 
-This is the name of the Arduino Sketch file (the one with the `.ino` extension). For Marlin, `Marlin.ino` will work. This is useful if you want to flash something else than Marlin, or if you specific Marlin sketch isn't named `Marlin.ino`.
+This is the name of the Arduino Sketch file (the one with the `.ino` extension). For Marlin, `Marlin.ino` will work. This is useful if you want to flash something else than Marlin, or if yout specific Marlin sketch isn't named `Marlin.ino`.
 
 ### Additional Boards URLs
 
