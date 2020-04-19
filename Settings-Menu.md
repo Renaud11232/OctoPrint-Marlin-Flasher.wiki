@@ -12,6 +12,14 @@ This is used to tell which flashing platform you will use to update Marlin. If y
 
 This is the maximum file size that you will be able to upload. 20MB is typically enough for Marlin. This setting needs OctoPrint to be restarted to be taken into account.
 
+### Pre flash script
+
+This is a GCODE script that will be executed right before the flashing process begins.
+
+### Post flash script
+
+This is a GCODE script that will be executed right after the flashing process ends.
+
 ## Arduino Settings
 
 ![Arduino Settings](img/configuration/arduino.png)
