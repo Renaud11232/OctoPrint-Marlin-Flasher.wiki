@@ -12,9 +12,17 @@ This is used to tell which flashing platform you will use to update Marlin. If y
 
 This is the maximum file size that you will be able to upload. 20MB is typically enough for Marlin. This setting needs OctoPrint to be restarted to be taken into account.
 
+### Pre flash delay
+
+This is the amount of time (in seconds) the plugin will wait before starting the flashing process (right after executing the pre flash script)
+
 ### Pre flash script
 
 This is a GCODE script that will be executed right before the flashing process begins.
+
+### Post flash delay
+
+This is the amount of time (in seconds) the plugin will wait after finishing the flashing process (before reconnecting the printer and before executing the post flash script)
 
 ### Post flash script
 
