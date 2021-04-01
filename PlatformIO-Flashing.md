@@ -1,10 +1,10 @@
-Once everything is installed and properly configured, you should be ready to use the plugin. To do that, go on the main UI page. There should be a new tab named **Marlin Flasher**. The content of this tab depends on the configured platform. Using Platform.io, this tab is split in two sections for the different steps you will have to go through in order to get your firmware flashed on your printer.
+Once everything is installed and properly configured, you should be ready to use the plugin. To do that, go on the main UI page. There should be a new tab named **Marlin Flasher**. The content of this tab depends on the configured platform. Using PlatformIO, this tab is split in two sections for the different steps you will have to go through in order to get your firmware flashed on your printer.
 
-## Platform.io Project
+## PlatformIO Project
 
 ![Project Section](img/usage/platformio/project.png)
 
-In this section you can upload a `.zip` file containing the source code of a Platform.io project. This file must contain the `platformio.ini` file. You don't need to modify the `platformio.ini` file anymore as the possible environments should now be detected, and if more than one is possible you will be able to select it within the web UI.
+In this section you can upload or provide a link to a `.zip` file containing the source code of a PlatformIO project. This file must contain the `platformio.ini` file. You don't need to modify the `platformio.ini` file anymore as the possible environments should now be detected, and if more than one is possible you will be able to select it within the web UI.
 
 If you changed the directory structure of Marlin or did not upload Marlin, `platformio.ini` still have to be properly configured as the detection will not work.
 

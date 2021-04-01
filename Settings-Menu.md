@@ -6,7 +6,13 @@ The Settings Menu is where you can easily configure the plugin. It's also that s
 
 ### Platform
 
-This is used to tell which flashing platform you will use to update Marlin. If you usually update Marlin using `Arduino IDE`, then pick Arduino. If you usually update your firmware using `Plaform.io`, then pick Platform.io. Platform.io is the only one to support more powerful 32bit boards.
+This is used to tell which flashing platform you will use to update Marlin. If you usually update Marlin using `Arduino IDE`, then pick Arduino. If you usually update your firmware using `PlaformIO`, then pick PlatformIO. PlatformIO is the only one to support more powerful 32bit boards.
+
+### Retrieving method
+
+This is used to configure how you are going to provide the firmware to flash.
+`Upload file` means you'll need to provide a file that you will have to upload yourself.
+`Download from URL` means you'll have to provide a URL where the plugin will be able to download your firmware.
 
 ### Maximum upload
 
@@ -44,9 +50,9 @@ This is the name of the Arduino Sketch file (the one with the `.ino` extension).
 
 This is useful if your board isn't supported by Arduino out of the box but can be installed via the board manager. For instance, the Anet A8 board can be flashed with arduino but with the [Sanguino package](https://github.com/Lauszus/Sanguino). One per line.
 
-## Platform.io Settings
+## PlatformIO Settings
 
-![Platform.io Settings](img/configuration/platformio.png)
+![PlatformIO Settings](img/configuration/platformio.png)
 
 ### Path to Platformio-Core
 

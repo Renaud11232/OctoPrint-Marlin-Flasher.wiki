@@ -15,4 +15,5 @@ plugins:
     pre_flash_delay: 5
     post_flash_script: 'M117 Post flash'
     post_flash_delay: 5
+    retrieving_method: upload
 ```

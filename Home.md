@@ -1,9 +1,9 @@
 Welcome to the OctoPrint-Marlin-Flasher wiki!
 
-## Please
+This should provide most of the information you need in order to get you started. This wiki assumes you are already familiar with the processing of upgrading your printer firmware.
 
-Don't blame me or be too harsh, I'm developping this on my free time alone and, while I try to test a new version as much as I can, I only have 1 printer to test. That being said, have fun using it :).
+If you are trying to install this on a Raspberry Pi (or any Linux based system), you'll need to be somewhat familiar with basic Linux commands and directory structure. Keep in mind that the compilation process will take some (a lot of) time. Especially on less powerful hardware (such as Raspberry Pi's).
 
 ## Warning
 
-As `arduino-cli` is still under developpement, this plugin only supports a limited number of versions at a time. Before posting an issue or asking for help, be sure to use `arduino-cli` version `0.5.0`, `0.6.0`, `0.7.x`, `0.8.x`, `0.9.x` or `0.10.x`.
+As `arduino-cli` is still under developpement, this plugin only supports a limited number of versions at a time. Before posting an issue or asking for help, be sure to use `arduino-cli` version `0.15.x` up to `0.17.x`.

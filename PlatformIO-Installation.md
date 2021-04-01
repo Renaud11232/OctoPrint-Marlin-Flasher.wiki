@@ -1,4 +1,4 @@
-In order to be able to flash a Platform.io project, you will need to install `PlatformIO-Core`. `PlatformIO-Core` is a lightweight command line tool to work with Platform.io projects. It is the only way to flash Marlin on more modern 32bits boards.
+In order to be able to flash a PlatformIO project, you will need to install `PlatformIO-Core`. `PlatformIO-Core` is a lightweight command line tool to work with PlatformIO projects. It is the only way to flash Marlin on more modern 32bits boards.
 
 ## Installation
 

@@ -6,8 +6,8 @@ See : [Arduino Flashing](Arduino-Flashing)
 
 You will want to flash using this method if you usually flash your board using Arduino IDE. This works with 8-bit boards.
 
-## Platform.io
+## PlatformIO
 
 See : [PlatformIO Flashing](PlatformIO-Flashing)
 
-You will want to flash using this method if you usually flash your board using Platform.io for Atom or Visual Studio. If you are using a 32bit board, this is your only choice. This works with 8 and 32-bit boards.
+You will want to flash using this method if you usually flash your board using PlatformIO for Atom or Visual Studio. If you are using a 32bit board, this is your only choice. This works with 8 and 32-bit boards.
