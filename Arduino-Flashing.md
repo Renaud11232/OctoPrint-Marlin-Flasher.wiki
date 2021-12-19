@@ -9,6 +9,14 @@ In this section, you can upload the sketch you will be flashing. You have two op
 * You can upload a `.zip` file containing the source code of an Arduino sketch. This way the compilation will be done on the machine hosting OctoPrint.
 * You can directly upload a compiled `.hex` file.
 
+### Creating a zip file
+
+If you decide on using a zip file, the firmware will be compiled on the machine running OctoPrint, you will then need to include **all** of the Marlin files and directories in the `.zip` file. Otherwise, PlatformIO won't be able to compile properly :
+
+![ZIP contents](img/usage/zip.png)
+
+There is no prefered way of creating the zip file. This depends on the Operating System you are using. For instance, on Windows, you could right click on the folder you want to zip. Then select `Send to` and `Compressed folder`. You can also create zip files using third party tools such as 7zip. For more precise information on your OS, a simple search can get you started.
+
 ## Cores
 
 ![Cores Section](img/usage/arduino/cores.png)

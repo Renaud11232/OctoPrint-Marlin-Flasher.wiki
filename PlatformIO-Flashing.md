@@ -8,6 +8,14 @@ In this section you can upload or provide a link to a `.zip` file containing the
 
 If you changed the directory structure of Marlin or did not upload Marlin, `platformio.ini` still have to be properly configured as the detection will not work.
 
+### Creating a zip file
+
+As the firmware will be compiled on the machine running OctoPrint, you need to include **all** of the Marlin files and directories in the `.zip` file. Otherwise, PlatformIO won't be able to compile properly :
+
+![ZIP contents](img/usage/zip.png)
+
+There is no prefered way of creating the zip file. This depends on the Operating System you are using. For instance, on Windows, you could right click on the folder you want to zip. Then select `Send to` and `Compressed folder`. You can also create zip files using third party tools such as 7zip. For more precise information on your OS, a simple search can get you started.
+
 ## Flash
 
 ![Flash Section](img/usage/platformio/flash.png)
