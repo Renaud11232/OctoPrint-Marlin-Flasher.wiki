@@ -14,6 +14,8 @@ As the firmware will be compiled on the machine running OctoPrint, you need to i
 
 ![ZIP contents](img/usage/zip.png)
 
+Don't include the `.pio` and/or `.vscode` folders in the archive. These files will cause the the zip file to be much larger & won't be used anyway.
+
 There is no prefered way of creating the zip file. This depends on the Operating System you are using. For instance, on Windows, you could right click on the folder you want to zip. Then select `Send to` and `Compressed folder`. You can also create zip files using third party tools such as 7zip. For more precise information on your OS, a simple search can get you started.
 
 ## Flash
