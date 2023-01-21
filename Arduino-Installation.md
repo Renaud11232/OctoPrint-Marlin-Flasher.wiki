@@ -16,7 +16,7 @@ If you want to have more control on how arduino-cli will be installed, you can i
 
 ### Download
 
-`arduino-cli` can be download from the official [GitHub page](https://github.com/arduino/arduino-cli/releases). Currently, only versions from `0.18.x` up to `0.24.x` are supported by the plugin. There are a few links depending of the environment you will be running it on (Windows, Linux, ...). Pick the one that will work for you. If you are using a Rasberry Pi, you should use the `Linux_ARMv6` version. Download it and extract it somewhere on the system that runs OctoPrint. On Linux, I like to place it in the `/opt` directory. Just remember where you did place it.
+`arduino-cli` can be download from the official [GitHub page](https://github.com/arduino/arduino-cli/releases). Currently, only versions from `0.18.x` up to `0.29.x` are supported by the plugin. There are a few links depending of the environment you will be running it on (Windows, Linux, ...). Pick the one that will work for you. If you are using a Rasberry Pi, you should use the `Linux_ARMv6` version. Download it and extract it somewhere on the system that runs OctoPrint. On Linux, I like to place it in the `/opt` directory. Just remember where you did place it.
 
 ### Install script
 
