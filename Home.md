@@ -6,4 +6,4 @@ If you are trying to install this on a Raspberry Pi (or any Linux based system),
 
 ## Warning
 
-As `arduino-cli` is still under developpement, this plugin only supports a limited number of versions at a time. Before posting an issue or asking for help, be sure to use `arduino-cli` version `0.18.x` up to `0.29.x`.
+As `arduino-cli` is still under developpement, this plugin only supports a limited number of versions at a time. Before posting an issue or asking for help, be sure to use `arduino-cli` version `0.18.x` up to `0.31.x`.
